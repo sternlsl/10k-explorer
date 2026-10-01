@@ -2,134 +2,149 @@
   "ticker": "BLNH",
   "name": "Blue Line Holdings, Inc.",
   "cik": 2029586,
-  "fiscalYear": 2025,
+  "fiscalYear": 2026,
   "fiscalYears": [
     2024,
-    2025
+    2025,
+    2026
   ],
   "metrics": {
     "revenue": null,
     "cogs": null,
     "grossProfit": null,
     "operatingIncome": {
-      "value": -106125,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-09-25"
+      "value": -71256,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-28"
     },
     "netIncome": {
-      "value": -106125,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-09-25"
+      "value": -81256,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-28"
     },
     "epsBasic": {
-      "value": -0.11,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-09-25"
+      "value": -0.01,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-28"
     },
     "epsDiluted": {
-      "value": -0.11,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-09-25"
+      "value": -0.01,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-28"
     },
     "currentAssets": {
-      "value": 20316,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-09-25"
+      "value": 7490,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-28"
     },
     "totalAssets": {
-      "value": 20316,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-09-25"
+      "value": 7490,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-28"
     },
     "currentLiabilities": {
-      "value": 32622,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-09-25"
+      "value": 91052,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-28"
     },
     "totalLiabilities": {
-      "value": 32622,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-09-25"
+      "value": 91052,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-28"
     },
     "shareholdersEquity": {
-      "value": -12306,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-09-25"
+      "value": -83562,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-28"
     },
     "operatingCashFlow": {
-      "value": -83878,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-09-25"
+      "value": -65636,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-28"
     },
     "capex": null
   },
   "history": {
     "revenue": {
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "cogs": {
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "grossProfit": {
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "operatingIncome": {
       "2024": null,
-      "2025": -106125
+      "2025": -106125,
+      "2026": -71256
     },
     "netIncome": {
       "2024": null,
-      "2025": -106125
+      "2025": -106125,
+      "2026": -81256
     },
     "epsBasic": {
       "2024": null,
-      "2025": -0.11
+      "2025": -0.01,
+      "2026": -0.01
     },
     "epsDiluted": {
       "2024": null,
-      "2025": -0.11
+      "2025": -0.01,
+      "2026": -0.01
     },
     "currentAssets": {
       "2024": 24719,
-      "2025": 20316
+      "2025": 20316,
+      "2026": 7490
     },
     "totalAssets": {
       "2024": 24719,
-      "2025": 20316
+      "2025": 20316,
+      "2026": 7490
     },
     "currentLiabilities": {
       "2024": 6000,
-      "2025": 32622
+      "2025": 32622,
+      "2026": 91052
     },
     "totalLiabilities": {
       "2024": 6000,
-      "2025": 32622
+      "2025": 32622,
+      "2026": 91052
     },
     "shareholdersEquity": {
       "2024": 403,
-      "2025": -12306
+      "2025": -50734,
+      "2026": -83562
     },
     "operatingCashFlow": {
       "2024": null,
-      "2025": -83878
+      "2025": -83878,
+      "2026": -65636
     },
     "capex": {
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     }
   },
-  "updatedAt": "2026-08-05T21:04:48.177Z"
+  "updatedAt": "2026-10-01T06:25:51.996Z"
 }

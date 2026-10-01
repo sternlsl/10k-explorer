@@ -2,13 +2,13 @@
   "ticker": "BDRY",
   "name": "Amplify Commodity Trust",
   "cik": 1610940,
-  "fiscalYear": 2025,
+  "fiscalYear": 2026,
   "fiscalYears": [
-    2021,
     2022,
     2023,
     2024,
-    2025
+    2025,
+    2026
   ],
   "metrics": {
     "revenue": null,
@@ -16,32 +16,32 @@
     "grossProfit": null,
     "operatingIncome": null,
     "netIncome": {
-      "value": -17498770,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-09-26"
+      "value": 79186043,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-25"
     },
     "epsBasic": null,
     "epsDiluted": null,
     "currentAssets": null,
     "totalAssets": {
-      "value": 68576852,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-09-26"
+      "value": 52694384,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-25"
     },
     "currentLiabilities": null,
     "totalLiabilities": {
-      "value": 1430593,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-09-26"
+      "value": 7574173,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-25"
     },
     "shareholdersEquity": {
-      "value": 67146259,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-09-26"
+      "value": 45120211,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-25"
     },
     "operatingCashFlow": {
       "value": 65392751,
@@ -53,103 +53,103 @@
   },
   "history": {
     "revenue": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "cogs": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "grossProfit": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "operatingIncome": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "netIncome": {
-      "2021": 59341361,
       "2022": -33398736,
       "2023": -35363570,
       "2024": 46451272,
-      "2025": -17498770
+      "2025": -17498770,
+      "2026": 79186043
     },
     "epsBasic": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "epsDiluted": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "currentAssets": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "totalAssets": {
-      "2021": null,
       "2022": 56099316,
       "2023": 79243680,
       "2024": 42508308,
-      "2025": 68576852
+      "2025": 68576852,
+      "2026": 52694384
     },
     "currentLiabilities": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "totalLiabilities": {
-      "2021": null,
       "2022": 9612148,
       "2023": 13881029,
       "2024": 1307337,
-      "2025": 1430593
+      "2025": 1430593,
+      "2026": 7574173
     },
     "shareholdersEquity": {
-      "2021": 114077152,
       "2022": 46487168,
       "2023": 65362651,
       "2024": 41200971,
-      "2025": 67146259
+      "2025": 67146259,
+      "2026": 45120211
     },
     "operatingCashFlow": {
-      "2021": 16426191,
       "2022": null,
       "2023": null,
       "2024": 65392751,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "capex": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     }
   },
-  "updatedAt": "2026-08-05T21:04:01.414Z"
+  "updatedAt": "2026-10-01T06:25:06.460Z"
 }

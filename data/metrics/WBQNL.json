@@ -2,13 +2,13 @@
   "ticker": "WBQNL",
   "name": "Woodbridge Liquidation Trust",
   "cik": 1785494,
-  "fiscalYear": 2025,
+  "fiscalYear": 2026,
   "fiscalYears": [
-    2021,
     2022,
     2023,
     2024,
-    2025
+    2025,
+    2026
   ],
   "metrics": {
     "revenue": null,
@@ -20,17 +20,17 @@
     "epsDiluted": null,
     "currentAssets": null,
     "totalAssets": {
-      "value": 64154000,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-09-25"
+      "value": 59765000,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-25"
     },
     "currentLiabilities": null,
     "totalLiabilities": {
-      "value": 26820000,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-09-25"
+      "value": 23908000,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-25"
     },
     "shareholdersEquity": null,
     "operatingCashFlow": null,
@@ -38,103 +38,103 @@
   },
   "history": {
     "revenue": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "cogs": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "grossProfit": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "operatingIncome": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "netIncome": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "epsBasic": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "epsDiluted": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "currentAssets": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "totalAssets": {
-      "2021": 199970000,
       "2022": 137818000,
       "2023": 33592000,
       "2024": 63380000,
-      "2025": 64154000
+      "2025": 64154000,
+      "2026": 59765000
     },
     "currentLiabilities": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "totalLiabilities": {
-      "2021": 70430000,
       "2022": 103423000,
       "2023": 26819000,
       "2024": 23511000,
-      "2025": 26820000
+      "2025": 26820000,
+      "2026": 23908000
     },
     "shareholdersEquity": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "operatingCashFlow": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "capex": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     }
   },
-  "updatedAt": "2026-08-05T21:02:15.225Z"
+  "updatedAt": "2026-10-01T06:23:20.813Z"
 }

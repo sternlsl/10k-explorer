@@ -2,85 +2,91 @@
   "ticker": "LDXC",
   "name": "Londax Corp.",
   "cik": 1985554,
-  "fiscalYear": 2025,
+  "fiscalYear": 2026,
   "fiscalYears": [
     2023,
     2024,
-    2025
+    2025,
+    2026
   ],
   "metrics": {
     "revenue": {
-      "value": 66410,
-      "year": 2025,
-      "periodEnd": "2025-05-31",
-      "filed": "2025-09-02"
+      "value": 28323,
+      "year": 2026,
+      "periodEnd": "2026-05-31",
+      "filed": "2026-09-15"
     },
     "cogs": {
-      "value": 12000,
-      "year": 2025,
-      "periodEnd": "2025-05-31",
-      "filed": "2025-09-02"
+      "value": 0,
+      "year": 2026,
+      "periodEnd": "2026-05-31",
+      "filed": "2026-09-15"
     },
     "grossProfit": {
-      "value": 54410,
-      "year": 2025,
-      "periodEnd": "2025-05-31",
-      "filed": "2025-09-02"
+      "value": 28323,
+      "year": 2026,
+      "periodEnd": "2026-05-31",
+      "filed": "2026-09-15"
     },
     "operatingIncome": {
-      "value": -1198,
-      "year": 2025,
-      "periodEnd": "2025-05-31",
-      "filed": "2025-09-02"
+      "value": -49292,
+      "year": 2026,
+      "periodEnd": "2026-05-31",
+      "filed": "2026-09-15"
     },
     "netIncome": {
-      "value": -1198,
-      "year": 2025,
-      "periodEnd": "2025-05-31",
-      "filed": "2025-09-02"
+      "value": -37343,
+      "year": 2026,
+      "periodEnd": "2026-05-31",
+      "filed": "2026-09-15"
     },
     "epsBasic": {
-      "value": 0,
-      "year": 2025,
-      "periodEnd": "2025-05-31",
-      "filed": "2025-09-02"
+      "value": -0.02,
+      "year": 2026,
+      "periodEnd": "2026-05-31",
+      "filed": "2026-09-15"
     },
     "epsDiluted": {
-      "value": 0,
-      "year": 2025,
-      "periodEnd": "2025-05-31",
-      "filed": "2025-09-02"
+      "value": -0.02,
+      "year": 2026,
+      "periodEnd": "2026-05-31",
+      "filed": "2026-09-15"
     },
     "currentAssets": {
-      "value": 30606,
-      "year": 2025,
-      "periodEnd": "2025-05-31",
-      "filed": "2025-09-02"
+      "value": 6675,
+      "year": 2026,
+      "periodEnd": "2026-05-31",
+      "filed": "2026-09-15"
     },
     "totalAssets": {
-      "value": 93308,
-      "year": 2025,
-      "periodEnd": "2025-05-31",
-      "filed": "2025-09-02"
+      "value": 44347,
+      "year": 2026,
+      "periodEnd": "2026-05-31",
+      "filed": "2026-09-15"
     },
     "currentLiabilities": {
-      "value": 55653,
-      "year": 2025,
-      "periodEnd": "2025-05-31",
-      "filed": "2025-09-02"
+      "value": 44035,
+      "year": 2026,
+      "periodEnd": "2026-05-31",
+      "filed": "2026-09-15"
     },
-    "totalLiabilities": null,
+    "totalLiabilities": {
+      "value": 44035,
+      "year": 2026,
+      "periodEnd": "2026-05-31",
+      "filed": "2026-09-15"
+    },
     "shareholdersEquity": {
-      "value": 37655,
-      "year": 2025,
-      "periodEnd": "2025-05-31",
-      "filed": "2025-09-02"
+      "value": 312,
+      "year": 2026,
+      "periodEnd": "2026-05-31",
+      "filed": "2026-09-15"
     },
     "operatingCashFlow": {
-      "value": 94461,
-      "year": 2025,
-      "periodEnd": "2025-05-31",
-      "filed": "2025-09-02"
+      "value": -44067,
+      "year": 2026,
+      "periodEnd": "2026-05-31",
+      "filed": "2026-09-15"
     },
     "capex": {
       "value": 0,
@@ -93,73 +99,87 @@
     "revenue": {
       "2023": null,
       "2024": 25297,
-      "2025": 66410
+      "2025": 66410,
+      "2026": 28323
     },
     "cogs": {
       "2023": null,
       "2024": 0,
-      "2025": 12000
+      "2025": 12000,
+      "2026": 0
     },
     "grossProfit": {
       "2023": null,
       "2024": 25297,
-      "2025": 54410
+      "2025": 54410,
+      "2026": 28323
     },
     "operatingIncome": {
       "2023": null,
       "2024": -1882,
-      "2025": -1198
+      "2025": -1198,
+      "2026": -49292
     },
     "netIncome": {
       "2023": null,
       "2024": -1882,
-      "2025": -1198
+      "2025": -1198,
+      "2026": -37343
     },
     "epsBasic": {
       "2023": null,
       "2024": 0,
-      "2025": 0
+      "2025": 0,
+      "2026": -0.02
     },
     "epsDiluted": {
       "2023": null,
       "2024": 0,
-      "2025": 0
+      "2025": 0,
+      "2026": -0.02
     },
     "currentAssets": {
       "2023": 4000,
       "2024": 54664,
-      "2025": 30606
+      "2025": 30606,
+      "2026": 6675
     },
     "totalAssets": {
       "2023": 4561,
       "2024": 57625,
-      "2025": 93308
+      "2025": 93308,
+      "2026": 44347
     },
     "currentLiabilities": {
       "2023": 760,
       "2024": 18772,
-      "2025": 55653
+      "2025": 55653,
+      "2026": 44035
     },
     "totalLiabilities": {
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": 55653,
+      "2026": 44035
     },
     "shareholdersEquity": {
       "2023": 3801,
       "2024": 38853,
-      "2025": 37655
+      "2025": 37655,
+      "2026": 312
     },
     "operatingCashFlow": {
       "2023": null,
       "2024": -53782,
-      "2025": 94461
+      "2025": 94461,
+      "2026": -44067
     },
     "capex": {
       "2023": null,
       "2024": 0,
-      "2025": null
+      "2025": null,
+      "2026": null
     }
   },
-  "updatedAt": "2026-08-05T21:04:46.187Z"
+  "updatedAt": "2026-10-01T06:25:49.971Z"
 }

@@ -2,13 +2,13 @@
   "ticker": "BCHG",
   "name": "Grayscale Bitcoin Cash Trust (BCH)",
   "cik": 1732409,
-  "fiscalYear": 2025,
+  "fiscalYear": 2026,
   "fiscalYears": [
-    2021,
     2022,
     2023,
     2024,
-    2025
+    2025,
+    2026
   ],
   "metrics": {
     "revenue": null,
@@ -16,26 +16,26 @@
     "grossProfit": null,
     "operatingIncome": null,
     "netIncome": {
-      "value": 44964000,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-09-05"
+      "value": -126403000,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-03"
     },
     "epsBasic": null,
     "epsDiluted": null,
     "currentAssets": null,
     "totalAssets": {
-      "value": 202961000,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-09-05"
+      "value": 76558000,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-03"
     },
     "currentLiabilities": null,
     "totalLiabilities": {
       "value": 0,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-09-05"
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-03"
     },
     "shareholdersEquity": null,
     "operatingCashFlow": null,
@@ -43,103 +43,103 @@
   },
   "history": {
     "revenue": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "cogs": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "grossProfit": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "operatingIncome": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "netIncome": {
-      "2021": 57380000,
       "2022": -135377000,
       "2023": 60799000,
       "2024": 20286000,
-      "2025": 44964000
+      "2025": 44964000,
+      "2026": -126403000
     },
     "epsBasic": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "epsDiluted": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "currentAssets": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "totalAssets": {
-      "2021": 155466000,
       "2022": 31213000,
       "2023": 92012000,
       "2024": 135014000,
-      "2025": 202961000
+      "2025": 202961000,
+      "2026": 76558000
     },
     "currentLiabilities": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "totalLiabilities": {
-      "2021": 0,
       "2022": 0,
       "2023": 0,
       "2024": 0,
-      "2025": 0
+      "2025": 0,
+      "2026": 0
     },
     "shareholdersEquity": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "operatingCashFlow": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "capex": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     }
   },
-  "updatedAt": "2026-08-05T21:04:03.630Z"
+  "updatedAt": "2026-10-01T06:25:08.598Z"
 }

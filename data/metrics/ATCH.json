@@ -2,139 +2,184 @@
   "ticker": "ATCH",
   "name": "AtlasClear Holdings, Inc.",
   "cik": 1963088,
-  "fiscalYear": 2023,
+  "fiscalYear": 2026,
   "fiscalYears": [
-    2021,
     2022,
-    2023
+    2023,
+    2024,
+    2025,
+    2026
   ],
   "metrics": {
-    "revenue": null,
+    "revenue": {
+      "value": 20052635,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-24"
+    },
     "cogs": null,
     "grossProfit": null,
     "operatingIncome": {
-      "value": -2737871,
-      "year": 2023,
-      "periodEnd": "2023-12-31",
-      "filed": "2024-04-16"
+      "value": -9770316,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-24"
     },
     "netIncome": {
-      "value": 794950,
-      "year": 2023,
-      "periodEnd": "2023-12-31",
-      "filed": "2024-04-16"
+      "value": 1962875,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-24"
     },
-    "epsBasic": null,
-    "epsDiluted": null,
+    "epsBasic": {
+      "value": 0.02,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-24"
+    },
+    "epsDiluted": {
+      "value": 0.02,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-24"
+    },
     "currentAssets": {
-      "value": 678382,
-      "year": 2023,
-      "periodEnd": "2023-12-31",
-      "filed": "2024-04-16"
+      "value": 45013974,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-24"
     },
     "totalAssets": {
-      "value": 55477860,
-      "year": 2023,
-      "periodEnd": "2023-12-31",
-      "filed": "2024-04-16"
+      "value": 71228683,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-24"
     },
     "currentLiabilities": {
-      "value": 12064611,
-      "year": 2023,
-      "periodEnd": "2023-12-31",
-      "filed": "2024-04-16"
+      "value": 29943860,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-24"
     },
     "totalLiabilities": {
-      "value": 12372267,
-      "year": 2023,
-      "periodEnd": "2023-12-31",
-      "filed": "2024-04-16"
+      "value": 50088410,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-24"
     },
     "shareholdersEquity": {
-      "value": -11512876,
-      "year": 2023,
-      "periodEnd": "2023-12-31",
-      "filed": "2024-04-16"
+      "value": 21140273,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-24"
     },
     "operatingCashFlow": {
-      "value": -1819835,
-      "year": 2023,
-      "periodEnd": "2023-12-31",
-      "filed": "2024-04-16"
+      "value": -6187135,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-24"
     },
     "capex": null
   },
   "history": {
     "revenue": {
-      "2021": null,
       "2022": null,
-      "2023": null
+      "2023": null,
+      "2024": null,
+      "2025": 10856612,
+      "2026": 20052635
     },
     "cogs": {
-      "2021": null,
       "2022": null,
-      "2023": null
+      "2023": null,
+      "2024": null,
+      "2025": null,
+      "2026": null
     },
     "grossProfit": {
-      "2021": null,
       "2022": null,
-      "2023": null
+      "2023": null,
+      "2024": null,
+      "2025": null,
+      "2026": null
     },
     "operatingIncome": {
-      "2021": null,
       "2022": -3024231,
-      "2023": -2737871
+      "2023": -2737871,
+      "2024": null,
+      "2025": -4917281,
+      "2026": -9770316
     },
     "netIncome": {
-      "2021": null,
       "2022": 11045567,
-      "2023": 794950
+      "2023": 794950,
+      "2024": null,
+      "2025": 5750293,
+      "2026": 1962875
     },
     "epsBasic": {
-      "2021": null,
       "2022": null,
-      "2023": null
+      "2023": null,
+      "2024": null,
+      "2025": 0.96,
+      "2026": 0.02
     },
     "epsDiluted": {
-      "2021": null,
       "2022": null,
-      "2023": null
+      "2023": null,
+      "2024": null,
+      "2025": 0.96,
+      "2026": 0.02
     },
     "currentAssets": {
-      "2021": null,
       "2022": 163212,
-      "2023": 678382
+      "2023": 678382,
+      "2024": null,
+      "2025": 34933938,
+      "2026": 45013974
     },
     "totalAssets": {
-      "2021": null,
       "2022": 204207681,
-      "2023": 55477860
+      "2023": 55477860,
+      "2024": null,
+      "2025": 60892833,
+      "2026": 71228683
     },
     "currentLiabilities": {
-      "2021": null,
       "2022": 5612724,
-      "2023": 12064611
+      "2023": 12064611,
+      "2024": null,
+      "2025": 41003400,
+      "2026": 29943860
     },
     "totalLiabilities": {
-      "2021": null,
       "2022": 5797318,
-      "2023": 12372267
+      "2023": 12372267,
+      "2024": null,
+      "2025": 67690281,
+      "2026": 50088410
     },
     "shareholdersEquity": {
-      "2021": -13885204,
       "2022": -5009839,
-      "2023": -11512876
+      "2023": -11512876,
+      "2024": -38108883,
+      "2025": -6797448,
+      "2026": 21140273
     },
     "operatingCashFlow": {
-      "2021": null,
       "2022": -1084259,
-      "2023": -1819835
+      "2023": -1819835,
+      "2024": null,
+      "2025": 822027,
+      "2026": -6187135
     },
     "capex": {
-      "2021": null,
       "2022": null,
-      "2023": null
+      "2023": null,
+      "2024": null,
+      "2025": null,
+      "2026": null
     }
   },
-  "updatedAt": "2026-08-05T21:01:56.281Z"
+  "updatedAt": "2026-10-01T06:23:02.029Z"
 }

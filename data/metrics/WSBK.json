@@ -2,11 +2,12 @@
   "ticker": "WSBK",
   "name": "Winchester Bancorp, Inc./MD/",
   "cik": 2047235,
-  "fiscalYear": 2025,
+  "fiscalYear": 2026,
   "fiscalYears": [
     2023,
     2024,
-    2025
+    2025,
+    2026
   ],
   "metrics": {
     "revenue": null,
@@ -14,48 +15,48 @@
     "grossProfit": null,
     "operatingIncome": null,
     "netIncome": {
-      "value": -874000,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-09-17"
+      "value": 4421000,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-16"
     },
     "epsBasic": {
-      "value": -0.09,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-09-17"
+      "value": 0.49,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-16"
     },
     "epsDiluted": {
-      "value": -0.09,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-09-17"
+      "value": 0.49,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-16"
     },
     "currentAssets": null,
     "totalAssets": {
-      "value": 949378000,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-09-17"
+      "value": 1095936000,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-16"
     },
     "currentLiabilities": null,
     "totalLiabilities": {
-      "value": 834026000,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-09-17"
+      "value": 975423000,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-16"
     },
     "shareholdersEquity": {
-      "value": 115352000,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-09-17"
+      "value": 120513000,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-16"
     },
     "operatingCashFlow": {
-      "value": 2465000,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-09-17"
+      "value": 5397000,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-09-16"
     },
     "capex": null
   },
@@ -63,73 +64,87 @@
     "revenue": {
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "cogs": {
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "grossProfit": {
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "operatingIncome": {
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "netIncome": {
       "2023": null,
       "2024": 786000,
-      "2025": -874000
+      "2025": -874000,
+      "2026": 4421000
     },
     "epsBasic": {
       "2023": null,
       "2024": null,
-      "2025": -0.09
+      "2025": -0.1,
+      "2026": 0.49
     },
     "epsDiluted": {
       "2023": null,
       "2024": null,
-      "2025": -0.09
+      "2025": -0.1,
+      "2026": 0.49
     },
     "currentAssets": {
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "totalAssets": {
       "2023": null,
       "2024": 852968000,
-      "2025": 949378000
+      "2025": 949378000,
+      "2026": 1095936000
     },
     "currentLiabilities": {
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "totalLiabilities": {
       "2023": null,
       "2024": 772680000,
-      "2025": 834026000
+      "2025": 834026000,
+      "2026": 975423000
     },
     "shareholdersEquity": {
       "2023": 77046000,
       "2024": 80288000,
-      "2025": 115352000
+      "2025": 115352000,
+      "2026": 120513000
     },
     "operatingCashFlow": {
       "2023": null,
       "2024": 231000,
-      "2025": 2465000
+      "2025": 2465000,
+      "2026": 5397000
     },
     "capex": {
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     }
   },
-  "updatedAt": "2026-08-05T21:00:58.637Z"
+  "updatedAt": "2026-10-01T06:22:04.184Z"
 }
