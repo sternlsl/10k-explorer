@@ -2,66 +2,67 @@
   "ticker": "CLRCF",
   "name": "ClimateRock",
   "cik": 1903392,
-  "fiscalYear": 2024,
+  "fiscalYear": 2025,
   "fiscalYears": [
     2021,
     2022,
     2023,
-    2024
+    2024,
+    2025
   ],
   "metrics": {
     "revenue": null,
     "cogs": null,
     "grossProfit": null,
     "operatingIncome": {
-      "value": -1835282,
-      "year": 2024,
-      "periodEnd": "2024-12-31",
-      "filed": "2025-06-25"
+      "value": -1869250,
+      "year": 2025,
+      "periodEnd": "2025-12-31",
+      "filed": "2026-10-16"
     },
     "netIncome": {
-      "value": -390001,
-      "year": 2024,
-      "periodEnd": "2024-12-31",
-      "filed": "2025-06-25"
+      "value": -1188424,
+      "year": 2025,
+      "periodEnd": "2025-12-31",
+      "filed": "2026-10-16"
     },
     "epsBasic": null,
     "epsDiluted": null,
     "currentAssets": {
-      "value": 14384,
-      "year": 2024,
-      "periodEnd": "2024-12-31",
-      "filed": "2025-06-25"
+      "value": 5670,
+      "year": 2025,
+      "periodEnd": "2025-12-31",
+      "filed": "2026-10-16"
     },
     "totalAssets": {
-      "value": 29395469,
-      "year": 2024,
-      "periodEnd": "2024-12-31",
-      "filed": "2025-06-25"
+      "value": 166608,
+      "year": 2025,
+      "periodEnd": "2025-12-31",
+      "filed": "2026-10-16"
     },
     "currentLiabilities": {
-      "value": 5767982,
-      "year": 2024,
-      "periodEnd": "2024-12-31",
-      "filed": "2025-06-25"
+      "value": 7936141,
+      "year": 2025,
+      "periodEnd": "2025-12-31",
+      "filed": "2026-10-16"
     },
     "totalLiabilities": {
-      "value": 8130482,
-      "year": 2024,
-      "periodEnd": "2024-12-31",
-      "filed": "2025-06-25"
+      "value": 10298641,
+      "year": 2025,
+      "periodEnd": "2025-12-31",
+      "filed": "2026-10-16"
     },
     "shareholdersEquity": {
-      "value": -8116098,
-      "year": 2024,
-      "periodEnd": "2024-12-31",
-      "filed": "2025-06-25"
+      "value": -10292971,
+      "year": 2025,
+      "periodEnd": "2025-12-31",
+      "filed": "2026-10-16"
     },
     "operatingCashFlow": {
-      "value": -1585446,
-      "year": 2024,
-      "periodEnd": "2024-12-31",
-      "filed": "2025-06-25"
+      "value": -458997,
+      "year": 2025,
+      "periodEnd": "2025-12-31",
+      "filed": "2026-10-16"
     },
     "capex": null
   },
@@ -70,86 +71,100 @@
       "2021": null,
       "2022": null,
       "2023": null,
-      "2024": null
+      "2024": null,
+      "2025": null
     },
     "cogs": {
       "2021": null,
       "2022": null,
       "2023": null,
-      "2024": null
+      "2024": null,
+      "2025": null
     },
     "grossProfit": {
       "2021": null,
       "2022": null,
       "2023": null,
-      "2024": null
+      "2024": null,
+      "2025": null
     },
     "operatingIncome": {
       "2021": null,
       "2022": -1768147,
       "2023": -1651206,
-      "2024": -1835282
+      "2024": -1835282,
+      "2025": -1869250
     },
     "netIncome": {
       "2021": null,
       "2022": -675874,
       "2023": 483430,
-      "2024": -390001
+      "2024": -390001,
+      "2025": -1188424
     },
     "epsBasic": {
       "2021": null,
       "2022": null,
       "2023": null,
-      "2024": null
+      "2024": null,
+      "2025": null
     },
     "epsDiluted": {
       "2021": null,
       "2022": null,
       "2023": null,
-      "2024": null
+      "2024": null,
+      "2025": null
     },
     "currentAssets": {
       "2021": 83343,
       "2022": 518253,
       "2023": 57702,
-      "2024": 14384
+      "2024": 14384,
+      "2025": 5670
     },
     "totalAssets": {
       "2021": 83343,
       "2022": 81557355,
       "2023": 28565916,
-      "2024": 29395469
+      "2024": 29395469,
+      "2025": 166608
     },
     "currentLiabilities": {
       "2021": 63073,
       "2022": 1485720,
       "2023": 3226185,
-      "2024": 5767982
+      "2024": 5767982,
+      "2025": 7936141
     },
     "totalLiabilities": {
       "2021": 63073,
       "2022": 3848220,
       "2023": 5638685,
-      "2024": 8130482
+      "2024": 8130482,
+      "2025": 10298641
     },
     "shareholdersEquity": {
       "2021": 20270,
       "2022": -3329967,
       "2023": -5580983,
-      "2024": -8116098
+      "2024": -8116098,
+      "2025": -10292971
     },
     "operatingCashFlow": {
       "2021": null,
       "2022": -884548,
       "2023": -1405945,
-      "2024": -1585446
+      "2024": -1585446,
+      "2025": -458997
     },
     "capex": {
       "2021": null,
       "2022": null,
       "2023": null,
-      "2024": null
+      "2024": null,
+      "2025": null
     }
   },
-  "updatedAt": "2026-08-05T21:02:20.694Z"
+  "updatedAt": "2026-11-01T06:16:56.723Z"
 }

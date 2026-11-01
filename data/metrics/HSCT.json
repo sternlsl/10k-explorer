@@ -2,174 +2,184 @@
   "ticker": "HSCT",
   "name": "HOOPS SCOUTING USA",
   "cik": 1721056,
-  "fiscalYear": 2025,
+  "fiscalYear": 2026,
   "fiscalYears": [
-    2021,
     2022,
     2023,
     2024,
-    2025
+    2025,
+    2026
   ],
   "metrics": {
     "revenue": {
-      "value": 0,
-      "year": 2019,
-      "periodEnd": "2019-06-30",
-      "filed": "2020-08-05"
+      "value": 20000,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-10-23"
     },
-    "cogs": null,
-    "grossProfit": null,
+    "cogs": {
+      "value": 15755,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-10-23"
+    },
+    "grossProfit": {
+      "value": 4245,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-10-23"
+    },
     "operatingIncome": null,
     "netIncome": {
-      "value": -20118,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2026-01-13"
+      "value": -71064,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-10-23"
     },
     "epsBasic": null,
     "epsDiluted": {
       "value": 0,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2026-01-13"
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-10-23"
     },
     "currentAssets": {
-      "value": 76889,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2026-01-13"
+      "value": 69127,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-10-23"
     },
     "totalAssets": {
-      "value": 76889,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2026-01-13"
+      "value": 69127,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-10-23"
     },
     "currentLiabilities": {
-      "value": 237676,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2026-01-13"
+      "value": 316978,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-10-23"
     },
     "totalLiabilities": {
-      "value": 253676,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2026-01-13"
+      "value": 316978,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-10-23"
     },
     "shareholdersEquity": {
-      "value": -176787,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2026-01-13"
+      "value": -247851,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-10-23"
     },
     "operatingCashFlow": {
-      "value": -29053,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2026-01-13"
+      "value": -44082,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-10-23"
     },
     "capex": null
   },
   "history": {
     "revenue": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": 0,
+      "2026": 20000
     },
     "cogs": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": 0,
+      "2026": 15755
     },
     "grossProfit": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": 0,
+      "2026": 4245
     },
     "operatingIncome": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "netIncome": {
-      "2021": -36592,
       "2022": -52443,
       "2023": -123699,
       "2024": -50878,
-      "2025": -20118
+      "2025": -20118,
+      "2026": -71064
     },
     "epsBasic": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "epsDiluted": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": 0,
-      "2025": 0
+      "2025": 0,
+      "2026": 0
     },
     "currentAssets": {
-      "2021": 10586,
       "2022": 392,
       "2023": 49381,
       "2024": 76945,
-      "2025": 76889
+      "2025": 76889,
+      "2026": 69127
     },
     "totalAssets": {
-      "2021": null,
       "2022": 392,
       "2023": 49381,
       "2024": 76945,
-      "2025": 76889
+      "2025": 76889,
+      "2026": 69127
     },
     "currentLiabilities": {
-      "2021": 27235,
       "2022": 66484,
       "2023": 139172,
       "2024": 217614,
-      "2025": 237676
+      "2025": 253676,
+      "2026": 316978
     },
     "totalLiabilities": {
-      "2021": 43235,
       "2022": 82484,
       "2023": 155172,
       "2024": 233614,
-      "2025": 253676
+      "2025": 253676,
+      "2026": 316978
     },
     "shareholdersEquity": {
-      "2021": -32649,
       "2022": -82092,
       "2023": -105791,
       "2024": -156669,
-      "2025": -176787
+      "2025": -176787,
+      "2026": -247851
     },
     "operatingCashFlow": {
-      "2021": -37562,
       "2022": -13194,
       "2023": -75297,
       "2024": -69385,
-      "2025": -29053
+      "2025": -29053,
+      "2026": -44082
     },
     "capex": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     }
   },
-  "updatedAt": "2026-08-05T21:04:47.194Z"
+  "updatedAt": "2026-11-01T06:19:21.591Z"
 }

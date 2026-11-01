@@ -2,70 +2,81 @@
   "ticker": "ADVB",
   "name": "Advanced Biomed Inc.",
   "cik": 1941029,
-  "fiscalYear": 2025,
+  "fiscalYear": 2026,
   "fiscalYears": [
     2023,
     2024,
-    2025
+    2025,
+    2026
   ],
   "metrics": {
-    "revenue": null,
+    "revenue": {
+      "value": 127637,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-10-13"
+    },
     "cogs": null,
     "grossProfit": null,
-    "operatingIncome": null,
+    "operatingIncome": {
+      "value": -6233542,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-10-13"
+    },
     "netIncome": {
-      "value": -3258969,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-10-08"
+      "value": 6677077,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-10-13"
     },
     "epsBasic": {
-      "value": -0.16,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-10-08"
+      "value": 5.33,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-10-13"
     },
     "epsDiluted": {
-      "value": -0.16,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-10-08"
+      "value": 5.33,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-10-13"
     },
     "currentAssets": {
-      "value": 6032571,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-10-08"
+      "value": 13749512,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-10-13"
     },
     "totalAssets": {
-      "value": 6512343,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-10-08"
+      "value": 13750716,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-10-13"
     },
     "currentLiabilities": {
-      "value": 2889128,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-10-08"
+      "value": 1473989,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-10-13"
     },
     "totalLiabilities": {
-      "value": 3034779,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-10-08"
+      "value": 1473989,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-10-13"
     },
     "shareholdersEquity": {
-      "value": 3477564,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-10-08"
+      "value": 12276727,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-10-13"
     },
     "operatingCashFlow": {
-      "value": -5825055,
-      "year": 2025,
-      "periodEnd": "2025-06-30",
-      "filed": "2025-10-08"
+      "value": -1946943,
+      "year": 2026,
+      "periodEnd": "2026-06-30",
+      "filed": "2026-10-13"
     },
     "capex": {
       "value": 31650,
@@ -78,73 +89,87 @@
     "revenue": {
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": 127637
     },
     "cogs": {
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "grossProfit": {
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "operatingIncome": {
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": -1086470,
+      "2026": -6233542
     },
     "netIncome": {
       "2023": null,
       "2024": -2782278,
-      "2025": -3258969
+      "2025": -3258969,
+      "2026": 6677077
     },
     "epsBasic": {
       "2023": null,
       "2024": -0.14,
-      "2025": -0.16
+      "2025": -3.18,
+      "2026": 5.33
     },
     "epsDiluted": {
       "2023": null,
       "2024": -0.14,
-      "2025": -0.16
+      "2025": -3.18,
+      "2026": 5.33
     },
     "currentAssets": {
       "2023": null,
       "2024": 3051110,
-      "2025": 6032571
+      "2025": 22382323,
+      "2026": 13749512
     },
     "totalAssets": {
       "2023": null,
       "2024": 4460247,
-      "2025": 6512343
+      "2025": 22862095,
+      "2026": 13750716
     },
     "currentLiabilities": {
       "2023": null,
       "2024": 2732460,
-      "2025": 2889128
+      "2025": 19238880,
+      "2026": 1473989
     },
     "totalLiabilities": {
       "2023": null,
       "2024": 2796989,
-      "2025": 3034779
+      "2025": 19384531,
+      "2026": 1473989
     },
     "shareholdersEquity": {
       "2023": 1305588,
       "2024": 1663258,
-      "2025": 3477564
+      "2025": 3477564,
+      "2026": 12276727
     },
     "operatingCashFlow": {
       "2023": null,
       "2024": -2126340,
-      "2025": -5825055
+      "2025": -5825055,
+      "2026": -1946943
     },
     "capex": {
       "2023": null,
       "2024": 74110,
-      "2025": 31650
+      "2025": 31650,
+      "2026": null
     }
   },
-  "updatedAt": "2026-08-05T21:02:57.322Z"
+  "updatedAt": "2026-11-01T06:17:33.332Z"
 }
