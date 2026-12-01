@@ -2,13 +2,13 @@
   "ticker": "GLEI",
   "name": "Galaxy Enterprises Inc. /WY/",
   "cik": 1871890,
-  "fiscalYear": 2025,
+  "fiscalYear": 2026,
   "fiscalYears": [
-    2021,
     2022,
     2023,
     2024,
-    2025
+    2025,
+    2026
   ],
   "metrics": {
     "revenue": null,
@@ -16,155 +16,155 @@
     "grossProfit": null,
     "operatingIncome": null,
     "netIncome": {
-      "value": -9748,
-      "year": 2025,
-      "periodEnd": "2025-07-31",
-      "filed": "2025-10-09"
+      "value": -19233,
+      "year": 2026,
+      "periodEnd": "2026-07-31",
+      "filed": "2026-11-05"
     },
     "epsBasic": {
       "value": 0,
-      "year": 2025,
-      "periodEnd": "2025-07-31",
-      "filed": "2025-10-09"
+      "year": 2026,
+      "periodEnd": "2026-07-31",
+      "filed": "2026-11-05"
     },
     "epsDiluted": null,
     "currentAssets": {
-      "value": 15185,
-      "year": 2025,
-      "periodEnd": "2025-07-31",
-      "filed": "2025-10-09"
+      "value": 10,
+      "year": 2026,
+      "periodEnd": "2026-07-31",
+      "filed": "2026-11-05"
     },
     "totalAssets": {
-      "value": 15185,
-      "year": 2025,
-      "periodEnd": "2025-07-31",
-      "filed": "2025-10-09"
+      "value": 10,
+      "year": 2026,
+      "periodEnd": "2026-07-31",
+      "filed": "2026-11-05"
     },
     "currentLiabilities": {
-      "value": 48447,
-      "year": 2025,
-      "periodEnd": "2025-07-31",
-      "filed": "2025-10-09"
+      "value": 52505,
+      "year": 2026,
+      "periodEnd": "2026-07-31",
+      "filed": "2026-11-05"
     },
     "totalLiabilities": {
-      "value": 48447,
-      "year": 2025,
-      "periodEnd": "2025-07-31",
-      "filed": "2025-10-09"
+      "value": 52505,
+      "year": 2026,
+      "periodEnd": "2026-07-31",
+      "filed": "2026-11-05"
     },
     "shareholdersEquity": {
-      "value": -33262,
-      "year": 2025,
-      "periodEnd": "2025-07-31",
-      "filed": "2025-10-09"
+      "value": -52495,
+      "year": 2026,
+      "periodEnd": "2026-07-31",
+      "filed": "2026-11-05"
     },
     "operatingCashFlow": {
-      "value": -453,
-      "year": 2025,
-      "periodEnd": "2025-07-31",
-      "filed": "2025-10-09"
+      "value": -175,
+      "year": 2026,
+      "periodEnd": "2026-07-31",
+      "filed": "2026-11-05"
     },
     "capex": null
   },
   "history": {
     "revenue": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "cogs": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "grossProfit": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "operatingIncome": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "netIncome": {
-      "2021": null,
       "2022": -45122,
       "2023": -7651,
       "2024": -20135,
-      "2025": -9748
+      "2025": -9748,
+      "2026": -19233
     },
     "epsBasic": {
-      "2021": null,
       "2022": null,
       "2023": 0,
       "2024": 0,
-      "2025": 0
+      "2025": 0,
+      "2026": 0
     },
     "epsDiluted": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "currentAssets": {
-      "2021": 55863,
       "2022": 29795,
       "2023": 15758,
       "2024": 15638,
-      "2025": 15185
+      "2025": 15185,
+      "2026": 10
     },
     "totalAssets": {
-      "2021": 55863,
       "2022": 29795,
       "2023": 15758,
       "2024": 15638,
-      "2025": 15185
+      "2025": 15185,
+      "2026": 10
     },
     "currentLiabilities": {
-      "2021": 6470,
       "2022": 25524,
       "2023": 19138,
       "2024": 39152,
-      "2025": 48447
+      "2025": 48447,
+      "2026": 52505
     },
     "totalLiabilities": {
-      "2021": 6470,
       "2022": 25524,
       "2023": 19138,
       "2024": 39152,
-      "2025": 48447
+      "2025": 48447,
+      "2026": 52505
     },
     "shareholdersEquity": {
-      "2021": 49393,
       "2022": 4271,
       "2023": -3379,
       "2024": -23514,
-      "2025": -33262
+      "2025": -33262,
+      "2026": -52495
     },
     "operatingCashFlow": {
-      "2021": null,
       "2022": -26068,
       "2023": -14037,
       "2024": -120,
-      "2025": -453
+      "2025": -453,
+      "2026": -175
     },
     "capex": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     }
   },
-  "updatedAt": "2026-08-05T21:03:58.722Z"
+  "updatedAt": "2026-12-01T06:22:50.815Z"
 }

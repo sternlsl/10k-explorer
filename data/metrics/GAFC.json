@@ -2,75 +2,86 @@
   "ticker": "GAFC",
   "name": "Guru App Factory Corp",
   "cik": 1989788,
-  "fiscalYear": 2025,
+  "fiscalYear": 2026,
   "fiscalYears": [
     2023,
     2024,
-    2025
+    2025,
+    2026
   ],
   "metrics": {
     "revenue": {
-      "value": 94500,
-      "year": 2025,
-      "periodEnd": "2025-07-31",
-      "filed": "2025-11-14"
+      "value": 52000,
+      "year": 2026,
+      "periodEnd": "2026-07-31",
+      "filed": "2026-11-13"
     },
-    "cogs": null,
-    "grossProfit": null,
+    "cogs": {
+      "value": 30000,
+      "year": 2026,
+      "periodEnd": "2026-07-31",
+      "filed": "2026-11-13"
+    },
+    "grossProfit": {
+      "value": 22000,
+      "year": 2026,
+      "periodEnd": "2026-07-31",
+      "filed": "2026-11-13"
+    },
     "operatingIncome": null,
     "netIncome": {
-      "value": -43690,
-      "year": 2025,
-      "periodEnd": "2025-07-31",
-      "filed": "2025-11-14"
+      "value": -59440,
+      "year": 2026,
+      "periodEnd": "2026-07-31",
+      "filed": "2026-11-13"
     },
     "epsBasic": {
       "value": -0.01,
-      "year": 2025,
-      "periodEnd": "2025-07-31",
-      "filed": "2025-11-14"
+      "year": 2026,
+      "periodEnd": "2026-07-31",
+      "filed": "2026-11-13"
     },
     "epsDiluted": {
       "value": -0.01,
-      "year": 2025,
-      "periodEnd": "2025-07-31",
-      "filed": "2025-11-14"
+      "year": 2026,
+      "periodEnd": "2026-07-31",
+      "filed": "2026-11-13"
     },
     "currentAssets": {
-      "value": 0,
-      "year": 2025,
-      "periodEnd": "2025-07-31",
-      "filed": "2025-11-14"
+      "value": 14000,
+      "year": 2026,
+      "periodEnd": "2026-07-31",
+      "filed": "2026-11-13"
     },
     "totalAssets": {
-      "value": 0,
-      "year": 2025,
-      "periodEnd": "2025-07-31",
-      "filed": "2025-11-14"
+      "value": 14000,
+      "year": 2026,
+      "periodEnd": "2026-07-31",
+      "filed": "2026-11-13"
     },
     "currentLiabilities": {
-      "value": 1303,
-      "year": 2025,
-      "periodEnd": "2025-07-31",
-      "filed": "2025-11-14"
+      "value": 74743,
+      "year": 2026,
+      "periodEnd": "2026-07-31",
+      "filed": "2026-11-13"
     },
     "totalLiabilities": {
-      "value": 1303,
-      "year": 2025,
-      "periodEnd": "2025-07-31",
-      "filed": "2025-11-14"
+      "value": 74743,
+      "year": 2026,
+      "periodEnd": "2026-07-31",
+      "filed": "2026-11-13"
     },
     "shareholdersEquity": {
-      "value": -1303,
-      "year": 2025,
-      "periodEnd": "2025-07-31",
-      "filed": "2025-11-14"
+      "value": -60743,
+      "year": 2026,
+      "periodEnd": "2026-07-31",
+      "filed": "2026-11-13"
     },
     "operatingCashFlow": {
-      "value": -23043,
-      "year": 2025,
-      "periodEnd": "2025-07-31",
-      "filed": "2025-11-14"
+      "value": -39222,
+      "year": 2026,
+      "periodEnd": "2026-07-31",
+      "filed": "2026-11-13"
     },
     "capex": null
   },
@@ -78,73 +89,87 @@
     "revenue": {
       "2023": null,
       "2024": 82500,
-      "2025": 94500
+      "2025": 94500,
+      "2026": 52000
     },
     "cogs": {
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": 70000,
+      "2026": 30000
     },
     "grossProfit": {
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": 24500,
+      "2026": 22000
     },
     "operatingIncome": {
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "netIncome": {
       "2023": null,
       "2024": -22972,
-      "2025": -43690
+      "2025": -43690,
+      "2026": -59440
     },
     "epsBasic": {
       "2023": null,
       "2024": 0,
-      "2025": -0.01
+      "2025": -0.01,
+      "2026": -0.01
     },
     "epsDiluted": {
       "2023": null,
       "2024": 0,
-      "2025": -0.01
+      "2025": -0.01,
+      "2026": -0.01
     },
     "currentAssets": {
       "2023": 4064,
       "2024": 63043,
-      "2025": 0
+      "2025": 0,
+      "2026": 14000
     },
     "totalAssets": {
       "2023": 4064,
       "2024": 68190,
-      "2025": 0
+      "2025": 0,
+      "2026": 14000
     },
     "currentLiabilities": {
       "2023": 825,
       "2024": 25803,
-      "2025": 1303
+      "2025": 1303,
+      "2026": 74743
     },
     "totalLiabilities": {
       "2023": 825,
       "2024": 25803,
-      "2025": 1303
+      "2025": 1303,
+      "2026": 74743
     },
     "shareholdersEquity": {
       "2023": 3239,
       "2024": 42387,
-      "2025": -1303
+      "2025": -1303,
+      "2026": -60743
     },
     "operatingCashFlow": {
       "2023": null,
       "2024": -37641,
-      "2025": -23043
+      "2025": -23043,
+      "2026": -39222
     },
     "capex": {
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     }
   },
-  "updatedAt": "2026-08-05T21:04:45.677Z"
+  "updatedAt": "2026-12-01T06:23:36.470Z"
 }

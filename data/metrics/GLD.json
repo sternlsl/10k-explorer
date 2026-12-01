@@ -2,13 +2,13 @@
   "ticker": "GLD",
   "name": "SPDR GOLD TRUST",
   "cik": 1222333,
-  "fiscalYear": 2025,
+  "fiscalYear": 2026,
   "fiscalYears": [
-    2021,
     2022,
     2023,
     2024,
-    2025
+    2025,
+    2026
   ],
   "metrics": {
     "revenue": null,
@@ -26,140 +26,140 @@
       "filed": "2017-11-28"
     },
     "netIncome": {
-      "value": 35553539000,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-11-25"
+      "value": 10764495000,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-11-24"
     },
     "epsBasic": {
-      "value": 111.13,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-11-25"
+      "value": 29.43,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-11-24"
     },
     "epsDiluted": null,
     "currentAssets": null,
     "totalAssets": {
-      "value": 124571115000,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-11-25"
+      "value": 141980319000,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-11-24"
     },
     "currentLiabilities": null,
     "totalLiabilities": {
-      "value": 38255000,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-11-25"
+      "value": 277911000,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-11-24"
     },
     "shareholdersEquity": null,
     "operatingCashFlow": {
       "value": 0,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-11-25"
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-11-24"
     },
     "capex": null
   },
   "history": {
     "revenue": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "cogs": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "grossProfit": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "operatingIncome": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "netIncome": {
-      "2021": -5746469000,
       "2022": -2944530000,
       "2023": 5548188000,
       "2024": 20362993000,
-      "2025": 35553539000
+      "2025": 35553538000,
+      "2026": 10764495000
     },
     "epsBasic": {
-      "2021": -15.25,
       "2022": -8.39,
       "2023": 17.5,
       "2024": 69.02,
-      "2025": 111.13
+      "2025": 111.13,
+      "2026": 29.43
     },
     "epsDiluted": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "currentAssets": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "totalAssets": {
-      "2021": 55474023000,
       "2022": 50693257000,
       "2023": 52539161000,
       "2024": 73727700000,
-      "2025": 124571115000
+      "2025": 124571115000,
+      "2026": 141980319000
     },
     "currentLiabilities": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "totalLiabilities": {
-      "2021": 18749000,
       "2022": 202797000,
       "2023": 17892000,
       "2024": 23553000,
-      "2025": 38255000
+      "2025": 38255000,
+      "2026": 277911000
     },
     "shareholdersEquity": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "operatingCashFlow": {
-      "2021": 0,
       "2022": 0,
       "2023": 0,
       "2024": 0,
-      "2025": 0
+      "2025": 0,
+      "2026": 0
     },
     "capex": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     }
   },
-  "updatedAt": "2026-08-05T21:04:11.977Z"
+  "updatedAt": "2026-12-01T06:23:03.478Z"
 }

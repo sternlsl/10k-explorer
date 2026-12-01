@@ -2,13 +2,13 @@
   "ticker": "PFLT",
   "name": "PennantPark Floating Rate Capital Ltd.",
   "cik": 1504619,
-  "fiscalYear": 2025,
+  "fiscalYear": 2026,
   "fiscalYears": [
-    2021,
     2022,
     2023,
     2024,
-    2025
+    2025,
+    2026
   ],
   "metrics": {
     "revenue": null,
@@ -16,140 +16,140 @@
     "grossProfit": null,
     "operatingIncome": null,
     "netIncome": {
-      "value": 66365000,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-11-24"
+      "value": 47190000,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-11-23"
     },
     "epsBasic": null,
     "epsDiluted": null,
     "currentAssets": null,
     "totalAssets": {
-      "value": 2913681000,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-11-24"
+      "value": 2558523000,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-11-23"
     },
     "currentLiabilities": null,
     "totalLiabilities": {
-      "value": 1839165000,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-11-24"
+      "value": 1551235000,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-11-23"
     },
     "shareholdersEquity": {
-      "value": 1074516000,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-11-24"
+      "value": 1007288000,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-11-23"
     },
     "operatingCashFlow": {
-      "value": -720581000,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-11-24"
+      "value": 358931000,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-11-23"
     },
     "capex": null
   },
   "history": {
     "revenue": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "cogs": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "grossProfit": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "operatingIncome": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "netIncome": {
-      "2021": 56516000,
       "2022": 3453000,
       "2023": 39261000,
       "2024": 91839000,
-      "2025": 66365000
+      "2025": 66365000,
+      "2026": 47190000
     },
     "epsBasic": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "epsDiluted": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "currentAssets": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "totalAssets": {
-      "2021": 1170856000,
       "2022": 1227474000,
       "2023": 1179611000,
       "2024": 2108845000,
-      "2025": 2913681000
+      "2025": 2913681000,
+      "2026": 2558523000
     },
     "currentLiabilities": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "totalLiabilities": {
-      "2021": 680245000,
       "2022": 700382000,
       "2023": 526006000,
       "2024": 1231551000,
-      "2025": 1839165000
+      "2025": 1839165000,
+      "2026": 1551235000
     },
     "shareholdersEquity": {
-      "2021": 490611000,
       "2022": 527092000,
       "2023": 653605000,
       "2024": 877294000,
-      "2025": 1074516000
+      "2025": 1074516000,
+      "2026": 1007288000
     },
     "operatingCashFlow": {
-      "2021": 49797000,
       "2022": -46579000,
       "2023": 140562000,
       "2024": -801378000,
-      "2025": -720581000
+      "2025": -720581000,
+      "2026": 358931000
     },
     "capex": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     }
   },
-  "updatedAt": "2026-08-05T20:58:15.184Z"
+  "updatedAt": "2026-12-01T06:17:08.335Z"
 }

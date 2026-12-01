@@ -2,13 +2,13 @@
   "ticker": "GLAD",
   "name": "GLADSTONE CAPITAL CORP",
   "cik": 1143513,
-  "fiscalYear": 2025,
+  "fiscalYear": 2026,
   "fiscalYears": [
-    2021,
     2022,
     2023,
     2024,
-    2025
+    2025,
+    2026
   ],
   "metrics": {
     "revenue": null,
@@ -16,10 +16,10 @@
     "grossProfit": null,
     "operatingIncome": null,
     "netIncome": {
-      "value": 57191000,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-11-17"
+      "value": 31996000,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-11-17"
     },
     "epsBasic": {
       "value": 2.11,
@@ -35,131 +35,131 @@
     },
     "currentAssets": null,
     "totalAssets": {
-      "value": 907597000,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-11-17"
+      "value": 973474000,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-11-17"
     },
     "currentLiabilities": null,
     "totalLiabilities": {
-      "value": 406175000,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-11-17"
+      "value": 453111000,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-11-17"
     },
     "shareholdersEquity": {
-      "value": 482035000,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-11-17"
+      "value": 469298000,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-11-17"
     },
     "operatingCashFlow": {
-      "value": -5489000,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-11-17"
+      "value": -56698000,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-11-17"
     },
     "capex": null
   },
   "history": {
     "revenue": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "cogs": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "grossProfit": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "operatingIncome": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "netIncome": {
-      "2021": 84299000,
       "2022": 19914000,
       "2023": 42668000,
       "2024": 94506000,
-      "2025": 57191000
+      "2025": 57191000,
+      "2026": 31996000
     },
     "epsBasic": {
-      "2021": 0.79,
       "2022": 1.88,
       "2023": 2.2,
       "2024": 2.11,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "epsDiluted": {
-      "2021": 0.79,
       "2022": 1.88,
       "2023": 2.2,
       "2024": 2.11,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "currentAssets": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "totalAssets": {
-      "2021": null,
       "2022": 660968000,
       "2023": 719498000,
       "2024": 812468000,
-      "2025": 907597000
+      "2025": 907597000,
+      "2026": 973474000
     },
     "currentLiabilities": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "totalLiabilities": {
-      "2021": null,
       "2022": 345481000,
       "2023": 310803000,
       "2024": 333727000,
-      "2025": 406175000
+      "2025": 406175000,
+      "2026": 453111000
     },
     "shareholdersEquity": {
-      "2021": 318439000,
       "2022": 315487000,
       "2023": 408695000,
       "2024": 470895000,
-      "2025": 482035000
+      "2025": 482035000,
+      "2026": 469298000
     },
     "operatingCashFlow": {
-      "2021": -14062000,
       "2022": -76401000,
       "2023": -10860000,
       "2024": 3240000,
-      "2025": -5489000
+      "2025": -5489000,
+      "2026": -56698000
     },
     "capex": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     }
   },
-  "updatedAt": "2026-08-05T20:59:10.760Z"
+  "updatedAt": "2026-12-01T06:18:03.676Z"
 }

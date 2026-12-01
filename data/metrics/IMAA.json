@@ -2,18 +2,19 @@
   "ticker": "IMAA",
   "name": "IMA Tech",
   "cik": 1980295,
-  "fiscalYear": 2025,
+  "fiscalYear": 2026,
   "fiscalYears": [
     2023,
     2024,
-    2025
+    2025,
+    2026
   ],
   "metrics": {
     "revenue": {
-      "value": 55374,
-      "year": 2025,
-      "periodEnd": "2025-04-30",
-      "filed": "2025-07-22"
+      "value": 0,
+      "year": 2026,
+      "periodEnd": "2026-04-30",
+      "filed": "2026-11-17"
     },
     "cogs": {
       "value": 55374,
@@ -29,47 +30,52 @@
       "filed": "2025-07-22"
     },
     "netIncome": {
-      "value": -55071,
-      "year": 2025,
-      "periodEnd": "2025-04-30",
-      "filed": "2025-07-22"
+      "value": -40849,
+      "year": 2026,
+      "periodEnd": "2026-04-30",
+      "filed": "2026-11-17"
     },
     "epsBasic": {
-      "value": -0.01,
-      "year": 2025,
-      "periodEnd": "2025-04-30",
-      "filed": "2025-07-22"
+      "value": -0.02,
+      "year": 2026,
+      "periodEnd": "2026-04-30",
+      "filed": "2026-11-17"
     },
-    "epsDiluted": null,
+    "epsDiluted": {
+      "value": -0.02,
+      "year": 2026,
+      "periodEnd": "2026-04-30",
+      "filed": "2026-11-17"
+    },
     "currentAssets": {
-      "value": 9400,
-      "year": 2025,
-      "periodEnd": "2025-04-30",
-      "filed": "2025-07-22"
+      "value": 0,
+      "year": 2026,
+      "periodEnd": "2026-04-30",
+      "filed": "2026-11-17"
     },
     "totalAssets": {
-      "value": 221656,
-      "year": 2025,
-      "periodEnd": "2025-04-30",
-      "filed": "2025-07-22"
+      "value": 0,
+      "year": 2026,
+      "periodEnd": "2026-04-30",
+      "filed": "2026-11-17"
     },
     "currentLiabilities": {
-      "value": 267297,
-      "year": 2025,
-      "periodEnd": "2025-04-30",
-      "filed": "2025-07-22"
+      "value": 540,
+      "year": 2026,
+      "periodEnd": "2026-04-30",
+      "filed": "2026-11-17"
     },
     "totalLiabilities": {
-      "value": 267297,
-      "year": 2025,
-      "periodEnd": "2025-04-30",
-      "filed": "2025-07-22"
+      "value": 540,
+      "year": 2026,
+      "periodEnd": "2026-04-30",
+      "filed": "2026-11-17"
     },
     "shareholdersEquity": {
-      "value": -45641,
-      "year": 2025,
-      "periodEnd": "2025-04-30",
-      "filed": "2025-07-22"
+      "value": -540,
+      "year": 2026,
+      "periodEnd": "2026-04-30",
+      "filed": "2026-11-17"
     },
     "operatingCashFlow": {
       "value": -89744,
@@ -83,73 +89,87 @@
     "revenue": {
       "2023": null,
       "2024": 10800,
-      "2025": 55374
+      "2025": 0,
+      "2026": 0
     },
     "cogs": {
       "2023": null,
       "2024": null,
-      "2025": 55374
+      "2025": 55374,
+      "2026": null
     },
     "grossProfit": {
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "operatingIncome": {
       "2023": null,
       "2024": -27835,
-      "2025": -55071
+      "2025": -55071,
+      "2026": null
     },
     "netIncome": {
       "2023": null,
       "2024": -27835,
-      "2025": -55071
+      "2025": -55071,
+      "2026": -40849
     },
     "epsBasic": {
       "2023": null,
       "2024": -0.01,
-      "2025": -0.01
+      "2025": -0.01,
+      "2026": -0.02
     },
     "epsDiluted": {
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": -0.01,
+      "2026": -0.02
     },
     "currentAssets": {
       "2023": 16000,
       "2024": 7732,
-      "2025": 9400
+      "2025": 221656,
+      "2026": 0
     },
     "totalAssets": {
       "2023": 29400,
       "2024": 276916,
-      "2025": 221656
+      "2025": 221656,
+      "2026": 0
     },
     "currentLiabilities": {
       "2023": 25431,
       "2024": 296133,
-      "2025": 267297
+      "2025": 267297,
+      "2026": 540
     },
     "totalLiabilities": {
       "2023": 25431,
       "2024": 296133,
-      "2025": 267297
+      "2025": 267297,
+      "2026": 540
     },
     "shareholdersEquity": {
       "2023": 3969,
       "2024": -19217,
-      "2025": -45641
+      "2025": -45641,
+      "2026": -540
     },
     "operatingCashFlow": {
       "2023": null,
       "2024": 75419,
-      "2025": -89744
+      "2025": -89744,
+      "2026": null
     },
     "capex": {
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     }
   },
-  "updatedAt": "2026-08-05T21:04:44.422Z"
+  "updatedAt": "2026-12-01T06:23:35.418Z"
 }

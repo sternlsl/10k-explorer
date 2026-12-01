@@ -2,13 +2,13 @@
   "ticker": "OCSL",
   "name": "Oaktree Specialty Lending Corp",
   "cik": 1414932,
-  "fiscalYear": 2025,
+  "fiscalYear": 2026,
   "fiscalYears": [
-    2021,
     2022,
     2023,
     2024,
-    2025
+    2025,
+    2026
   ],
   "metrics": {
     "revenue": null,
@@ -16,150 +16,150 @@
     "grossProfit": null,
     "operatingIncome": null,
     "netIncome": {
-      "value": 33920000,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-11-18"
+      "value": 40285000,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-11-17"
     },
     "epsBasic": {
-      "value": 0.39,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-11-18"
+      "value": 0.46,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-11-17"
     },
     "epsDiluted": {
-      "value": 0.39,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-11-18"
+      "value": 0.46,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-11-17"
     },
     "currentAssets": null,
     "totalAssets": {
-      "value": 3002991000,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-11-18"
+      "value": 2822963000,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-11-17"
     },
     "currentLiabilities": null,
     "totalLiabilities": {
-      "value": 1537178000,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-11-18"
+      "value": 1446350000,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-11-17"
     },
     "shareholdersEquity": {
-      "value": 1465813000,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-11-18"
+      "value": 1376613000,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-11-17"
     },
     "operatingCashFlow": {
-      "value": 228373000,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-11-18"
+      "value": 177218000,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-11-17"
     },
     "capex": null
   },
   "history": {
     "revenue": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "cogs": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "grossProfit": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "operatingIncome": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "netIncome": {
-      "2021": 237260000,
       "2022": 29223000,
       "2023": 117331000,
       "2024": 57905000,
-      "2025": 33920000
+      "2025": 33920000,
+      "2026": 40285000
     },
     "epsBasic": {
-      "2021": 4.39,
       "2022": 0.48,
       "2023": 1.63,
       "2024": 0.72,
-      "2025": 0.39
+      "2025": 0.39,
+      "2026": 0.46
     },
     "epsDiluted": {
-      "2021": 4.39,
       "2022": 0.48,
       "2023": 1.63,
       "2024": 0.72,
-      "2025": 0.39
+      "2025": 0.39,
+      "2026": 0.46
     },
     "currentAssets": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "totalAssets": {
-      "2021": null,
       "2022": 2646313000,
       "2023": 3217839000,
       "2024": 3198341000,
-      "2025": 3002991000
+      "2025": 3002991000,
+      "2026": 2822963000
     },
     "currentLiabilities": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "totalLiabilities": {
-      "2021": null,
       "2022": 1400750000,
       "2023": 1702075000,
       "2024": 1710530000,
-      "2025": 1537178000
+      "2025": 1537178000,
+      "2026": 1446350000
     },
     "shareholdersEquity": {
-      "2021": 1312823000,
       "2022": 1245563000,
       "2023": 1515764000,
       "2024": 1487811000,
-      "2025": 1465813000
+      "2025": 1465813000,
+      "2026": 1376613000
     },
     "operatingCashFlow": {
-      "2021": -230521000,
       "2022": 22395000,
       "2023": 228762000,
       "2024": 19076000,
-      "2025": 228373000
+      "2025": 228373000,
+      "2026": 177218000
     },
     "capex": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     }
   },
-  "updatedAt": "2026-08-05T20:57:59.686Z"
+  "updatedAt": "2026-12-01T06:16:52.460Z"
 }
