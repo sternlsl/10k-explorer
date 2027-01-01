@@ -2,79 +2,104 @@
   "ticker": "TDOG",
   "name": "21Shares Dogecoin ETF",
   "cik": 2064314,
-  "fiscalYear": 2025,
+  "fiscalYear": 2026,
   "fiscalYears": [
-    2025
+    2025,
+    2026
   ],
   "metrics": {
     "revenue": null,
     "cogs": null,
     "grossProfit": null,
     "operatingIncome": null,
-    "netIncome": null,
+    "netIncome": {
+      "value": -818674,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-12-23"
+    },
     "epsBasic": null,
     "epsDiluted": null,
     "currentAssets": null,
     "totalAssets": {
-      "value": 100,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2026-03-16"
+      "value": 2269576,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-12-23"
     },
     "currentLiabilities": null,
-    "totalLiabilities": null,
+    "totalLiabilities": {
+      "value": 93,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-12-23"
+    },
     "shareholdersEquity": {
-      "value": 100,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2026-03-16"
+      "value": 2269483,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-12-23"
     },
     "operatingCashFlow": null,
     "capex": null
   },
   "history": {
     "revenue": {
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "cogs": {
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "grossProfit": {
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "operatingIncome": {
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "netIncome": {
-      "2025": null
+      "2025": null,
+      "2026": -818674
     },
     "epsBasic": {
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "epsDiluted": {
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "currentAssets": {
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "totalAssets": {
-      "2025": 100
+      "2025": 100,
+      "2026": 2269576
     },
     "currentLiabilities": {
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "totalLiabilities": {
-      "2025": null
+      "2025": null,
+      "2026": 93
     },
     "shareholdersEquity": {
-      "2025": 100
+      "2025": 100,
+      "2026": 2269483
     },
     "operatingCashFlow": {
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "capex": {
-      "2025": null
+      "2025": null,
+      "2026": null
     }
   },
-  "updatedAt": "2026-08-05T21:04:12.920Z"
+  "updatedAt": "2027-01-01T06:18:52.786Z"
 }

@@ -2,124 +2,139 @@
   "ticker": "RAC-UN",
   "name": "Rithm Acquisition Corp.",
   "cik": 2047497,
-  "fiscalYear": 2025,
+  "fiscalYear": 2026,
   "fiscalYears": [
     2024,
-    2025
+    2025,
+    2026
   ],
   "metrics": {
     "revenue": null,
     "cogs": null,
     "grossProfit": null,
     "operatingIncome": {
-      "value": -545996,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-12-19"
+      "value": -1223801,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-12-14"
     },
     "netIncome": {
-      "value": 5451008,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-12-19"
+      "value": 8001683,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-12-14"
     },
     "epsBasic": null,
     "epsDiluted": null,
     "currentAssets": {
-      "value": 804147,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-12-19"
+      "value": 112280,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-12-14"
     },
     "totalAssets": {
-      "value": 236870253,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-12-19"
+      "value": 245320556,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-12-14"
     },
     "currentLiabilities": {
-      "value": 51261,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-12-19"
+      "value": 499881,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-12-14"
     },
     "totalLiabilities": {
-      "value": 8101261,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-12-19"
+      "value": 8549881,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-12-14"
     },
     "shareholdersEquity": {
-      "value": -7220105,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-12-19"
+      "value": -8437601,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-12-14"
     },
     "operatingCashFlow": {
-      "value": -673161,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-12-19"
+      "value": -623958,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-12-14"
     },
     "capex": null
   },
   "history": {
     "revenue": {
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "cogs": {
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "grossProfit": {
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "operatingIncome": {
       "2024": null,
-      "2025": -545996
+      "2025": -545996,
+      "2026": -1223801
     },
     "netIncome": {
       "2024": null,
-      "2025": 5451008
+      "2025": 5451008,
+      "2026": 8001683
     },
     "epsBasic": {
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "epsDiluted": {
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "currentAssets": {
       "2024": null,
-      "2025": 804147
+      "2025": 804147,
+      "2026": 112280
     },
     "totalAssets": {
       "2024": null,
-      "2025": 236870253
+      "2025": 236870253,
+      "2026": 245320556
     },
     "currentLiabilities": {
       "2024": null,
-      "2025": 51261
+      "2025": 51261,
+      "2026": 499881
     },
     "totalLiabilities": {
       "2024": null,
-      "2025": 8101261
+      "2025": 8101261,
+      "2026": 8549881
     },
     "shareholdersEquity": {
       "2024": 0,
-      "2025": -7220105
+      "2025": -7220105,
+      "2026": -8437601
     },
     "operatingCashFlow": {
       "2024": null,
-      "2025": -673161
+      "2025": -673161,
+      "2026": -623958
     },
     "capex": {
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     }
   },
-  "updatedAt": "2026-08-05T20:59:50.225Z"
+  "updatedAt": "2027-01-01T06:14:31.167Z"
 }

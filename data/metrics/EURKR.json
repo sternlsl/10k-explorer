@@ -2,65 +2,66 @@
   "ticker": "EURKR",
   "name": "Eureka Acquisition Corp",
   "cik": 2000410,
-  "fiscalYear": 2025,
+  "fiscalYear": 2026,
   "fiscalYears": [
     2023,
     2024,
-    2025
+    2025,
+    2026
   ],
   "metrics": {
     "revenue": null,
     "cogs": null,
     "grossProfit": null,
     "operatingIncome": {
-      "value": -859747,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-12-15"
+      "value": -929277,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-12-28"
     },
     "netIncome": {
-      "value": 1370753,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-12-15"
+      "value": -34159,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-12-28"
     },
     "epsBasic": null,
     "epsDiluted": null,
     "currentAssets": {
-      "value": 99308,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-12-15"
+      "value": 45243,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-12-28"
     },
     "totalAssets": {
-      "value": 31437630,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-12-15"
+      "value": 3265998,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-12-28"
     },
     "currentLiabilities": {
-      "value": 724581,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-12-15"
+      "value": 2974552,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-12-28"
     },
     "totalLiabilities": {
-      "value": 724581,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-12-15"
+      "value": 2974552,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-12-28"
     },
     "shareholdersEquity": {
-      "value": -625273,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-12-15"
+      "value": -2929309,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-12-28"
     },
     "operatingCashFlow": {
-      "value": -668921,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-12-15"
+      "value": -601205,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-12-28"
     },
     "capex": null
   },
@@ -68,73 +69,87 @@
     "revenue": {
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "cogs": {
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "grossProfit": {
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "operatingIncome": {
       "2023": null,
       "2024": -354066,
-      "2025": -859747
+      "2025": -859747,
+      "2026": -929277
     },
     "netIncome": {
       "2023": null,
       "2024": 255721,
-      "2025": 1370753
+      "2025": 1370753,
+      "2026": -34159
     },
     "epsBasic": {
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "epsDiluted": {
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "currentAssets": {
       "2023": 47200,
       "2024": 734197,
-      "2025": 99308
+      "2025": 99308,
+      "2026": 45243
     },
     "totalAssets": {
       "2023": 284102,
       "2024": 58843984,
-      "2025": 31437630
+      "2025": 31437630,
+      "2026": 3265998
     },
     "currentLiabilities": {
       "2023": 264427,
       "2024": 49723,
-      "2025": 724581
+      "2025": 724581,
+      "2026": 2974552
     },
     "totalLiabilities": {
       "2023": 264427,
       "2024": 49723,
-      "2025": 724581
+      "2025": 724581,
+      "2026": 2974552
     },
     "shareholdersEquity": {
       "2023": 19675,
       "2024": 2864986,
-      "2025": -625273
+      "2025": -625273,
+      "2026": -2929309
     },
     "operatingCashFlow": {
       "2023": null,
       "2024": -282509,
-      "2025": -668921
+      "2025": -668921,
+      "2026": -601205
     },
     "capex": {
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     }
   },
-  "updatedAt": "2026-08-05T21:01:43.827Z"
+  "updatedAt": "2027-01-01T06:16:24.551Z"
 }

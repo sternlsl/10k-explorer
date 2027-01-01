@@ -2,13 +2,13 @@
   "ticker": "GOVB",
   "name": "Gouverneur Bancorp, Inc./MD/",
   "cik": 1978811,
-  "fiscalYear": 2025,
+  "fiscalYear": 2026,
   "fiscalYears": [
-    2021,
     2022,
     2023,
     2024,
-    2025
+    2025,
+    2026
   ],
   "metrics": {
     "revenue": null,
@@ -16,155 +16,155 @@
     "grossProfit": null,
     "operatingIncome": null,
     "netIncome": {
-      "value": 733000,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-12-19"
+      "value": -2317000,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-12-23"
     },
     "epsBasic": {
-      "value": 0.72,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-12-19"
+      "value": -2.25,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-12-23"
     },
     "epsDiluted": {
-      "value": 0.72,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-12-19"
+      "value": -2.25,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-12-23"
     },
     "currentAssets": null,
     "totalAssets": {
-      "value": 198528000,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-12-19"
+      "value": 191697000,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-12-23"
     },
     "currentLiabilities": null,
     "totalLiabilities": {
-      "value": 166420000,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-12-19"
+      "value": 161677000,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-12-23"
     },
     "shareholdersEquity": {
-      "value": 32108000,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-12-19"
+      "value": 30020000,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-12-23"
     },
     "operatingCashFlow": {
-      "value": 830000,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-12-19"
+      "value": 2778000,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-12-23"
     },
     "capex": {
-      "value": 177000,
-      "year": 2025,
-      "periodEnd": "2025-09-30",
-      "filed": "2025-12-19"
+      "value": 426000,
+      "year": 2026,
+      "periodEnd": "2026-09-30",
+      "filed": "2026-12-23"
     }
   },
   "history": {
     "revenue": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "cogs": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "grossProfit": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "operatingIncome": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "netIncome": {
-      "2021": null,
       "2022": 1527000,
       "2023": 317000,
       "2024": 539000,
-      "2025": 733000
+      "2025": 733000,
+      "2026": -2317000
     },
     "epsBasic": {
-      "2021": null,
       "2022": 0.75,
       "2023": 0.16,
       "2024": 0.51,
-      "2025": 0.72
+      "2025": 0.72,
+      "2026": -2.25
     },
     "epsDiluted": {
-      "2021": null,
       "2022": 0.75,
       "2023": 0.16,
       "2024": 0.51,
-      "2025": 0.72
+      "2025": 0.72,
+      "2026": -2.25
     },
     "currentAssets": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "totalAssets": {
-      "2021": null,
       "2022": 213019000,
       "2023": 205885000,
       "2024": 197260000,
-      "2025": 198528000
+      "2025": 198528000,
+      "2026": 191697000
     },
     "currentLiabilities": {
-      "2021": null,
       "2022": null,
       "2023": null,
       "2024": null,
-      "2025": null
+      "2025": null,
+      "2026": null
     },
     "totalLiabilities": {
-      "2021": null,
       "2022": 188190000,
       "2023": 180777000,
       "2024": 164495000,
-      "2025": 166420000
+      "2025": 166420000,
+      "2026": 161677000
     },
     "shareholdersEquity": {
-      "2021": 27402000,
       "2022": 24829000,
       "2023": 25108000,
       "2024": 32765000,
-      "2025": 32108000
+      "2025": 32108000,
+      "2026": 30020000
     },
     "operatingCashFlow": {
-      "2021": null,
       "2022": -2509000,
       "2023": 5669000,
       "2024": -2978000,
-      "2025": 830000
+      "2025": 830000,
+      "2026": 2778000
     },
     "capex": {
-      "2021": null,
       "2022": 188000,
       "2023": 160000,
       "2024": 98000,
-      "2025": 177000
+      "2025": 177000,
+      "2026": 426000
     }
   },
-  "updatedAt": "2026-08-05T21:02:30.515Z"
+  "updatedAt": "2027-01-01T06:17:10.987Z"
 }
